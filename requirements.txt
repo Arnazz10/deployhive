@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+docker
+kubernetes
+boto3
+prometheus-client
+python-dotenv
+GitPython
+cryptography
